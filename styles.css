@@ -1,0 +1,136 @@
+/* Estilo general */
+body {
+  font-family: "Montserrat", sans-serif;
+  margin: 0;
+  padding: 1rem ;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+header {
+  background-image: url('./img/fondoFrutas.png');
+  background-size: contain;
+  background-repeat: no-repeat;  
+  background-position: center; 
+  width: 100%;
+  color:#3e2a1d;
+  text-align: center;
+  position: relative;
+  text-align: center;
+  padding: 40px 0;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+#indice{
+    font-weight: 500;
+    padding: 5px 8px;
+    background-color:#d08d62;
+    color: white;
+    border-radius: 8px;
+}
+
+.grid-contenedor {
+  background-color:#f6f6f6;
+  display: grid;
+  grid-template-columns: 50px 1fr 100px 100px;
+  gap: 15px;
+  align-items: center;
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+
+.registro-grid {
+  display: contents;
+}
+
+.registro-grid p,
+.registro-grid h3 {
+  padding: 8px;
+  margin: 0;
+  border-bottom: 1px solid #eee;
+}
+p{
+   text-align: center;
+}
+h3{
+    font-size: 1rem;
+    color: rgb(136, 136, 136);
+}
+
+/* Botones */
+button {
+  padding: 8px 10px;
+  background-color:#80b400;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  margin-top: 5px;
+  box-shadow: 2px 2px 4px rgb(172, 171, 171, 0.8);
+}
+
+button:hover {
+  opacity: 0.8;
+}
+
+button:active {
+    background-color:#5a7c02;
+    box-shadow: inset 2px 2px 4px rgb(172, 171, 171, 0.8)
+}
+
+.eliminar{
+    background-color:#763017;
+}
+
+.editar, .eliminar{
+    font-size: 0.8rem;
+    padding: 4px 5px;
+}
+
+/* Input y formulario */
+form {
+  margin-bottom: 20px;
+  background: #fff;
+  padding: 20px 30px;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+input[type="text"] {
+  padding: 6px;
+  width: 200px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+#botonLimpiar{
+  display: flex;
+  margin: 20px 10px;
+  justify-content: end;
+}
+#btnLimpiar{
+  padding: 8px 10px;
+  background-color:#4a6602;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  margin-top: 5px;
+  box-shadow: 2px 2px 4px rgb(172, 171, 171, 0.8);
+}
+
+#btnLimpiar:hover{
+  transform: scale(1.1);
+}
+#btnLimpiar:active{
+  background-color:#ff290d;
+}

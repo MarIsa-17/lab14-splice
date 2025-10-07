@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro Frutería</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <img src="fondoFrutas.png" alt="">
+        <h1>Registro Frutería</h1>
+    </header>
+    <main>
+        <form id="recepcionDatos">
+            <p id="indice">Registro: <span>0</span></p>
+            <div>            
+                <label>Fruta:</label>
+                <input type="text" id="nombreFruta" placeholder="Mango..." required>
+            </div>
+            <button type="button" id="btnAgregar">Agregar</button>
+        </form>
+        <section id="muestraDatos" class="grid-contenedor">
+        </section>
+        <div id="botonLimpiar">
+            <button type="button" id="btnLimpiar">Limpiar Todo</button>
+        </div>
+    </main>
+    <script src="script.js" ></script>
+</body>
+</html>
